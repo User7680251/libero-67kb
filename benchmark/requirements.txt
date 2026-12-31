@@ -1,0 +1,16 @@
+-r ../requirements.txt
+
+# Install CPU PyTorch separately (see README.md).
+mujoco==3.3.1
+robosuite==1.4.1
+bddl==1.0.1
+gym==0.26.2
+PyYAML>=6.0,<7
+easydict==1.13
+cloudpickle>=3.1,<4
+future==1.0.0
+matplotlib==3.9.4
+h5py>=3.10,<4
+scikit-image==0.25.2
+Wand>=0.6.13,<0.8
+setuptools<81
